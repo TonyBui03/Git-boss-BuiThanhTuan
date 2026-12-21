@@ -1,0 +1,18 @@
+[
+    {
+        "id": "u_admin",
+        "username": "admin",
+        "name": "Quản trị viên Codestar",
+        "email": "admin@codestar.vn",
+        "role": "admin",
+        "password_hash": "$2y$10$vJ5qDJhRvBttfGzbFlapl.IyQxN\/GoIADqHZ7zbQEbyhcf7iFaXci"
+    },
+    {
+        "id": "u_sv1",
+        "username": "hocvien1",
+        "name": "Nguyễn Văn A",
+        "email": "hocvien1@gmail.com",
+        "role": "student",
+        "password_hash": "$2y$10$p5hSkWGaPCAG3Q0PwwCb\/e0KTxj2eTfCF1XW1mwRQl\/9l2FspPvQm"
+    }
+]
