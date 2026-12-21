@@ -1,0 +1,24 @@
+[
+    {
+        "id": "REG-8DB9D15A",
+        "user_id": null,
+        "fullname": "Bùi Thanh Tuân",
+        "email": "buithanhtuan101002@gamil.com",
+        "phone": "0912345678",
+        "course": "BE",
+        "note": "",
+        "id_card": "67e5bb2df95a190d17c93e8452b62b0f.jpg",
+        "created_at": "2026-12-21 07:51:17"
+    },
+    {
+        "id": "REG-6BE17DC0",
+        "user_id": "u_sv1",
+        "fullname": "Nguyễn Văn A",
+        "email": "hocvien1@gmail.com",
+        "phone": "0987655677",
+        "course": "FE",
+        "note": "",
+        "id_card": "003af9e1077b30b3f59f8d5b4bfb86b3.jpg",
+        "created_at": "2026-12-21 07:57:24"
+    }
+]
