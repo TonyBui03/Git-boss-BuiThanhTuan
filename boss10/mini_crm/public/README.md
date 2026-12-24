@@ -270,14 +270,3 @@ php -S localhost:8000 -t public
 > **Lưu ý:** Nếu tự thêm tài khoản mới trong phpMyAdmin, **không** nhập mật khẩu dạng chữ thường. Hãy tạo chuỗi hash bằng `password_hash('123456', PASSWORD_DEFAULT)` rồi mới lưu vào cột `password`.
 
 ---
-
-## 9. Tóm tắt kiến thức chính khi báo cáo / vấn đáp
-
-1. **Vì sao phải chặn quyền ở Server (`Auth::requireAdmin()`) thay vì chỉ ẩn nút trên HTML?**
-   Ẩn nút chỉ mang tính trải nghiệm giao diện; người dùng vẫn có thể gõ thẳng URL (ví dụ `/courses/create`, `/reports`) hoặc gửi request `POST` giả mạo để thao tác. Kiểm tra tại Server và trả về `403 Forbidden` mới đảm bảo an toàn.
-2. **Vì sao dùng `hash_equals()` khi kiểm tra CSRF token?**
-   Để tránh tấn công phân tích thời gian (*Timing Attack*) khi so sánh hai chuỗi bí mật.
-3. **Vì sao dùng `LEFT JOIN` trong báo cáo lớp học?**
-   Để vẫn hiển thị đầy đủ các lớp chưa có học viên đăng ký (`current_students = 0`, `revenue = 0`) thay vì bị mất dòng như `INNER JOIN`.
-4. **Vì sao dùng `Transaction` + `FOR UPDATE` khi đăng ký lớp?**
-   Để khóa dòng lớp học trong lúc kiểm tra sĩ số và thêm bản ghi `enrollments`, đảm bảo 2 request gửi lên cùng lúc không làm lớp bị vượt `max_students`.
