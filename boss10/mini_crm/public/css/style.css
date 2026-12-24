@@ -1,0 +1,381 @@
+/* ===== 1. RESET & KHUNG TRANG ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 20px 16px;
+    line-height: 1.6;
+    color: #1f2937;
+    background-color: #f3f4f6;
+}
+
+h2 {
+    color: #111827;
+    margin-top: 0;
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+}
+
+/* ===== 2. THANH MENU ĐIỀU HƯỚNG (RESPONSIVE FLEXBOX) ===== */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    background: #ffffff;
+    padding: 14px 20px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+nav a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 600;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    background-color: #eff6ff;
+    color: #1d4ed8;
+}
+
+.nav-user {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+/* ===== 3. BẢNG DỮ LIỆU (CUỘN NGANG TRÊN ĐIỆN THOẠI) ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+th,
+td {
+    border-bottom: 1px solid #e5e7eb;
+    padding: 12px 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background-color: #f9fafb;
+    color: #374151;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+/* ===== 4. FORM NHẬP LIỆU ===== */
+/* Chỉ tạo card trắng cho các form nhập liệu lớn (Create, Edit, Login) */
+form:not(.inline-form):not(nav form):not(td form) {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* Giữ các nút Đăng xuất (trong menu) và Xóa / Báo nghỉ (trong bảng) gọn gàng */
+.inline-form,
+nav form,
+td form {
+    display: inline-block;
+    background: none;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #374151;
+    font-size: 14px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    max-width: 520px;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #111827;
+    background-color: #fff;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ===== 5. CÁC NÚT BẤM ===== */
+.btn {
+    padding: 9px 16px;
+    background: #2563eb;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background-color 0.2s, transform 0.1s;
+    text-align: center;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
+
+.btn-danger {
+    background: #dc2626;
+}
+
+.btn-danger:hover {
+    background: #b91c1c;
+}
+
+.btn-secondary {
+    background: #6b7280;
+}
+
+.btn-secondary:hover {
+    background: #4b5563;
+}
+
+.btn-sm {
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+/* ===== 6. TRANG ĐĂNG NHẬP ===== */
+.login-body {
+    max-width: 440px;
+    margin-top: 60px;
+}
+
+.error-text {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+.seed-box {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #4b5563;
+    background: #ffffff;
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1px dashed #d1d5db;
+    line-height: 1.7;
+}
+
+/* ===== 7. CHÂN TRANG ===== */
+footer {
+    margin-top: 40px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+    color: #6b7280;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* ===== 8. TỐI ƯU CHO ĐIỆN THOẠI (MOBILE < 768px) ===== */
+@media (max-width: 768px) {
+    body {
+        padding: 12px 10px;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    /* Menu xếp gọn, user xuống dòng dưới */
+    nav {
+        padding: 12px;
+        gap: 6px 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+
+    .nav-user {
+        margin-left: 0;
+        width: 100%;
+        justify-content: space-between;
+        padding-top: 10px;
+        margin-top: 4px;
+        border-top: 1px solid #e5e7eb;
+    }
+
+    /* Bảng tự cuộn ngang mượt trên điện thoại */
+    table {
+        display: block;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+
+    th,
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    /* Form lớn rộng full màn hình */
+    form:not(.inline-form):not(nav form):not(td form) {
+        padding: 16px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+        max-width: 100%;
+    }
+
+    /* Chỉ kéo dài nút bấm trong form lớn (Create/Edit/Login) */
+    form:not(.inline-form):not(nav form):not(td form) .btn {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+}
+
+/* ===== 9. THẺ BÁO CÁO KPI ===== */
+h3 {
+    color: #111827;
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.kpi-card {
+    background: #ffffff;
+    padding: 18px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.kpi-label {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.kpi-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.kpi-highlight {
+    background: #2563eb;
+}
+
+.kpi-highlight .kpi-label,
+.kpi-highlight .kpi-value {
+    color: #ffffff;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* ===== 9. THẺ BÁO CÁO KPI ===== */
+h3 {
+    color: #111827;
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.kpi-card {
+    background: #ffffff;
+    padding: 18px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+.kpi-label {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 6px;
+}
+
+.kpi-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.kpi-highlight {
+    background: #2563eb;
+}
+
+.kpi-highlight .kpi-label,
+.kpi-highlight .kpi-value {
+    color: #ffffff;
+}
+
+.text-center {
+    text-align: center;
+}
